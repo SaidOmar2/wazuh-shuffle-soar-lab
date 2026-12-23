@@ -1,0 +1,9 @@
+{
+  "title": "TEST: SOC Lab SSH brute force from 192.0.2.10",
+  "rule_id": "100100",
+  "all_fields": {
+    "timestamp": "2026-01-01T00:00:00Z",
+    "agent": {"name": "linux-agent"},
+    "data": {"srcip": "192.0.2.10"}
+  }
+}
